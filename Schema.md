@@ -1,11 +1,11 @@
 # users 
-id
-username
-email
-password_digest
-session_token
-created_at
-updated_at  
+* id
+* username
+* email
+* password_digest
+* session_token
+* created_at
+* updated_at  
 
 # photos
 id 
