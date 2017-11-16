@@ -1,4 +1,4 @@
-### A one page, scroll-able line of photos posted by users as a representation of themselves. 
+### Pictures are worth a thousand words, so with Instagram, users can visually represent themselves in a easy 1 page, scrolling way with other users. 
 
 # MVP
 1. Images 
