@@ -1,1 +1,1 @@
-Sample state coming soon
+Coming soon
