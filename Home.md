@@ -3,7 +3,7 @@
 # Instagram Proposal
 
 * [MVP List](https://github.com/AnnaNOh/instagram/wiki/MVP-List)
-* Schema
+* [Schema](https://github.com/AnnaNOh/instagram/wiki/Schema)
 * Routes
 * Sample State
 * Component Hierarchy
