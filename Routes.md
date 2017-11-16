@@ -1,1 +1,1 @@
-Routes coming soon
+Coming soon
