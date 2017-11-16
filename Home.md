@@ -2,7 +2,7 @@
 
 # Instagram Proposal
 
-* MVP List [MVP List ](https://github.com/AnnaNOh/instagram/wiki/MVP-List)
+* [MVP List](https://github.com/AnnaNOh/instagram/wiki/MVP-List)
 * Schema
 * Routes
 * Sample State
