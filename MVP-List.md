@@ -1,4 +1,4 @@
-### Pictures are worth a thousand words, so with Instagram, users can visually represent themselves in a easy 1 page, scrolling way with other users. 
+### With Instagram, users can visually represent themselves in a easy 1 page, scrolling way with other users. 
 
 # MVP
 1. Images 
