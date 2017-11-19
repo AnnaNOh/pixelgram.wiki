@@ -21,6 +21,6 @@
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
-##BONUS Features:
-5. Bonus: direct messaging 
-6. Bonus: hashtags
+## BONUS Features:
+1. Bonus: direct messaging 
+2. Bonus: hashtags
