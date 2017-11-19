@@ -1,5 +1,7 @@
 ### Welcome to the Instagram wiki!
 
+[Instagram Copy]()
+
 # Instagram Proposal
 
 * [MVP List](https://github.com/AnnaNOh/instagram/wiki/MVP-List)
