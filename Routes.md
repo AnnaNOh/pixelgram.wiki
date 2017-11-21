@@ -33,10 +33,10 @@
 
 # Frontend Routes
 
-/login
-/signup
-/main - homepage, index of photos
-/photos/:photoId - photo show
-/users/:userId - user profile
+    /login
+    /signup
+    /main - homepage, index of photos
+    /photos/:photoId - photo show
+    /users/:userId - user profile
 
 
