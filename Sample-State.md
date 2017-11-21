@@ -26,7 +26,7 @@
             current_user_likes: true
           }
             },
-            comments: {
+        comments: {
           1: {
             id: 1,
             body: "I've been there before",
