@@ -7,7 +7,6 @@
             body: "Taken in the East Bay",
             author_id: 11,
             likes: 12,
-            comments: [1,2],
             // current_user_likes allows us to know whether to post or delete a user's like!
             current_user_likes: false
           },
@@ -17,7 +16,6 @@
             body: "I love coffee",
             author_id: 25,
             likes: 45,
-            comments: [],
             current_user_likes: true
           },
           3: {
@@ -26,7 +24,6 @@
             body: "Cats are the best",
             author_id: 25,
             likes: 16,
-            comments: [],
             current_user_likes: true
           }
             },
