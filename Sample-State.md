@@ -7,7 +7,6 @@
             body: "Taken in the East Bay",
             author_id: 11,
             likes: 12,
-            // current_user_likes allows us to know whether to post or delete a user's like!
             current_user_likes: false
           },
           2: {
