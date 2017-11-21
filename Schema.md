@@ -1,46 +1,56 @@
 # users 
-* id
-* username
-* email
-* img_url
-* password_digest
-* session_token
-* created_at
-* updated_at  
+| Users           | Data Type | Validations              |
+| ----------------|:---------:| ------------------------:|
+| id              | integer   |not null, primary key     |
+| username        | string    |not null, indexed         |
+| email           | string    |not null, indexed, unique |
+| img_url         | string    |                          |
+| password_digest | string    |not null                  |
+| session_token   | string    |not null, indexed, unique |
+| created_at      | datetime  |not null                   |
+| updated_at      | datetime  |not null                   |
+
 
 # photos
-* id 
-* img_url
-* body
-* author_id
-* likes
-* comments
-* current_user_likes
-* created_at
-* updated_at
-
+| Photos               | Data Type | Validations               |
+| ---------------------|:---------:| -------------------------:|
+| id                   | integer   |not null, primary key      |
+| img_url              | string    |not null                   |
+| body                 | text      |                           |
+| author_id            | integer   |not null, indexed, foreign |
+| created_at           | datetime  |not null                   |
+| updated_at           | datetime  |not null                   |
+ 
 
 # comments 
-* id 
-* body
-* author_id (users)
-* photo_id
-* created_at
-* updated_at  
+| Comments             | Data Type | Validations               |
+| ---------------------|:---------:| -------------------------:|
+| id                   | integer   |not null, primary key      |
+| body                 | text      |not null                   |
+| author_id            | integer   |not null, indexed, foreign |
+| photo_id             | integer   |not null, indexed, foreign |
+| created_at           | datetime  |not null                   |
+| updated_at           | datetime  |not null                   |
+
 
 
 # likes 
-* id
-* user_id
-* photo_id
-* created_at
-* updated_at
+| Likes                | Data Type | Validations               |
+| ---------------------|:---------:| -------------------------:|
+| id                   | integer   |not null, primary key      |
+| user_id              | integer   |not null, indexed, foreign |
+| photo_id             | integer   |not null, indexed, foreign |
+| created_at           | datetime  |not null                   |
+| updated_at           | datetime  |not null                   |
 
 
 # following
-* id 
-* followers_id
-* following_id
-* created_at
-* updated_at  
+| Following            | Data Type | Validations               |
+| ---------------------|:---------:| -------------------------:|
+| id                   | integer   |not null, primary key      |
+| followers_id         | integer   |not null, indexed, foreign |
+| following_id         | integer   |not null, indexed, foreign |
+| created_at           | datetime  |not null                   |
+| updated_at           | datetime  |not null                   |
+
 
