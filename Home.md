@@ -1,6 +1,6 @@
 ### Welcome to the Instagram wiki!
 
-[Instagram Copy]()
+[Instagram Copy](https://pixelrush.herokuapp.com/)
 
 # Instagram Proposal
 
